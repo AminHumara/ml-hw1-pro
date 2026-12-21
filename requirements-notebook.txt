@@ -1,0 +1,5 @@
+-r requirements.txt
+ydata-profiling==4.18.0
+phik
+ipykernel
+setuptools==80.9.0
